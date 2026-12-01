@@ -181,15 +181,25 @@ Evidence phải đến từ sự kiện, hành vi, workaround và hậu quả đ
 
 **Problem Hypothesis nhóm mang sang Chặng 2:**
 
-………………………………………………………………………………
+Khi học viên làm xong bài, sắp đến hạn nộp mà không chắc mình làm đúng yêu cầu, họ không có cách nào biết kịp bài mình còn thiếu gì so với kỳ vọng của giảng viên ở từng tiêu chí. Nguyên nhân là rubric trừu tượng hoặc không được dùng để tự kiểm tra, không có bài mẫu, và không ai phản hồi kịp trước hạn nộp. Hệ quả là học viên nộp bài trong trạng thái không chắc chắn và bị trừ điểm vì những lỗi lẽ ra sửa được nếu biết sớm. *(Pain Hypothesis A; B được giữ làm giả thuyết cạnh tranh.)*
 
 **Điều gì phải đúng để giả thuyết đứng vững:**
 
-………………………………………………………………………………
+* **Situation có thật và lặp lại:** học viên kể được ít nhất một lần cụ thể trong 1–2 tuần gần đây (nhớ tên bài, deadline, phần không chắc), và tình huống xảy ra ở từ 2 bài trở lên.
+* **Sự không chắc xuất hiện *sau khi làm xong*, không phải ngay lúc đọc đề.** Đây là điểm phân biệt A với B.
+* **Workaround hiện tại không đủ:** học viên đã chủ động hỏi TA hoặc bạn, đọc lại rubric, dùng ChatGPT…, nhưng các cách này chậm, không đáng tin, hoặc không chỉ ra được đang thiếu ở tiêu chí nào.
+* **Consequence quan sát được:** học viên bị trừ điểm hoặc phải nộp lại, và feedback của TA chỉ ra đúng chỗ họ từng nghi ngờ.
+* **Nếu biết sớm, học viên sẽ sửa:** họ còn thời gian và động lực để sửa trước hạn. Nếu không, mắt xích "hiểu lỗi → sửa → nộp lại" ở Mục 2 bị đứt.
 
 **Điều gì có thể khiến nhóm sửa hoặc bác bỏ giả thuyết:**
 
-………………………………………………………………………………
+* Sự không chắc bắt đầu ngay khi đọc đề và học viên làm sai hướng từ đầu → chuyển sang **Pain B**. Khi đó gốc vấn đề nằm ở cách ra đề hoặc viết rubric (giảng viên), không nằm ở khâu tự kiểm tra.
+* Học viên chỉ nói chung chung, không kể được lần cụ thể nào, hoặc thường tự tin khi nộp → situation không có thật.
+* Có "không chắc" nhưng điểm vẫn ổn, không có hậu quả gì → pain không đủ lớn để đáng giải quyết.
+* Workaround hiện tại (hỏi bạn, ChatGPT) đã đủ nhanh và tốt → pain đã được xử lý.
+* Học viên biết mình sai nhưng vẫn không sửa vì hết thời gian hoặc không quan tâm điểm → barrier là thời gian/động lực, không phải thiếu thông tin.
+* Chỉ xảy ra với một đề đặc biệt mơ hồ → lỗi của đề, không phải pattern của học viên.
+* Học viên không thật sự đau nhưng TA có pain rõ về tải chấm → chuyển actor sang **TA** (nhánh thứ hai ở Mục 3).
 
 **Solution Parking Lot:** brainstorm ít nhất năm hướng, trong đó có ít nhất một hướng không sử dụng AI.
 
