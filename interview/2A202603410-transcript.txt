@@ -1,0 +1,25 @@
+Bản transcript cuộc phỏng vấn:
+
+**Người phỏng vấn:** Xin chào bạn P01, cho tôi xin phép được phỏng vấn bạn vài câu nhé.  
+**P01:** Ok bạn.  
+
+**Người phỏng vấn:** Đầu tiên, tôi muốn hỏi bạn kể lại giúp mình từ lúc nhận đề bài cho đến lúc bấm nộp thì bạn có cảm thấy lấn cấn ở đoạn nào không (về bài lab)?  
+**P01:** Bài lab của mình có vài vấn đề:
+- **Vấn đề format:** Có sự bất đồng nhất giữa format ghi trên LMS và format trong file README của repository. Cấu trúc tên bài thay đổi theo từng bài lab nên mất thời gian xác định và dễ sai. Ví dụ ở bài LP 1, mình bị sai tên nên phải gửi đơn xin chương trình tạo lại repo, rất mất thời gian.
+- **Vấn đề file submission:** Với những repo không có file submission chuẩn, mình phải tự suy luận từ đề ra nên dễ bị thừa file. Cấu trúc file submission lại khá dày đặc, nếu tự viết rất dễ sai format nên thường phải nhờ AI tạo format giúp.
+
+**Người phỏng vấn:** Khi thấy chưa chắc chắn, bạn đã làm gì để biết bài mình ổn hay chưa và dựa vào đâu để biết?  
+**P01:** 
+- **Dùng AI:** Nhờ AI kiểm tra cấu trúc nộp bài và file trong README. Nếu AI phản hồi chưa ok thì đọc lại xem thừa hay thiếu gì rồi nhờ AI sửa.
+- **Hỏi bạn xung quanh:** Do tính chất chỉ nộp bài được một lần, trước khi bấm submit mình phải hỏi các bạn xung quanh xem đặt cấu trúc như vậy đúng chưa. Khi các bạn xác nhận rồi mới bấm nộp.
+- **Rà soát lại sau khi nộp:** Sau khi bấm nộp bài, vì trong ngày vẫn có thể commit sửa tiếp nên mình tiếp tục kiểm tra phần submission xem còn thiếu gì không và hỏi thêm các bạn xung quanh.
+
+**Người phỏng vấn:** Việc đó có mất nhiều thời gian không?  
+**P01:** Mất tầm **2 đến 3 phút**, thực ra không mất quá nhiều thời gian nhưng do lặp đi lặp lại hằng ngày nên cảm thấy khá phiền.
+
+**Người phỏng vấn:** Thường sau khi nộp những bài chưa sửa thì bạn nhận lại điểm hoặc nhận xét thế nào, có bị trừ điểm đúng ở phần bạn từng lo không?  
+**P01:** Nếu nộp sai form thì không được chấm, dẫn đến kết quả không tốt và hầu như là **0 điểm**. Với những bài bị sai như vậy, mình hầu như đều phải gửi đơn xin phép bên chương trình cho nộp lại.
+
+**Người phỏng vấn:** Cảm ơn bạn, rất tốt.
+
+***
