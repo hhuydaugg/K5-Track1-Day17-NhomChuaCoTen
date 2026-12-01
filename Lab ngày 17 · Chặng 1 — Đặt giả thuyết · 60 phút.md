@@ -81,13 +81,14 @@ Một solution có thể liên quan đến **nhiều nhóm user hoặc stakehold
 
 | Actor | Họ đang làm gì? | Pain hoặc hậu quả có thể có | Họ hưởng lợi thế nào? |
 | :---- | :---- | :---- | :---- |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| **Học viên** | Làm bài, nộp bài, chờ kết quả | Không chắc mình làm đúng yêu cầu, lo lắng, chờ feedback lâu, mất điểm vì hiểu sai đề, phải làm lại | Biết sớm chỗ thiếu, sửa kịp, tự tin hơn |
+| **TA** | Chấm bài theo rubric, viết feedback, trả lời thắc mắc | Khối lượng chấm lớn, phải viết đi viết lại feedback cho cùng một lỗi cơ bản, bị hỏi lại nhiều lần | Bài đến tay đã bớt lỗi hiển nhiên, tập trung feedback sâu hơn |
+| **Giảng viên** | Ra đề, viết rubric, theo dõi kết quả lớp | Đề hoặc rubric mơ hồ khiến nhiều học viên hiểu sai, kết quả lớp thấp | Thấy tiêu chí nào hay bị hiểu sai để sửa đề hoặc rubric |
+| **Đơn vị đào tạo** | Vận hành khoá học | Tỉ lệ hoàn thành và mức hài lòng thấp, chi phí TA cao | Giữ chân học viên, giảm chi phí chấm |
 
-**Actor nhóm chọn để điều tra trước:** ………………………………………………..
+**Actor nhóm chọn để điều tra trước:** Học viên đã nộp bài mà không chắc mình làm đúng yêu cầu.
 
-**Vì sao chọn nhánh này thay vì actor khác:** …………………………………………..
+**Vì sao chọn nhánh này thay vì actor khác:** học viên vừa là người trực tiếp dùng solution vừa là người *phải* thay đổi hành vi (sửa và nộp lại) để có outcome. Đây cũng là nhóm khớp với tiêu chí phỏng vấn của case. TA được giữ làm nhánh thứ hai: nếu evidence cho thấy học viên không thật sự đau, có thể pain chính nằm ở phía TA (tải chấm).
 
 ## **4\. Situation & Job — User đang cố làm gì trong tình huống nào?**
 
@@ -101,25 +102,22 @@ Chọn một khoảnh khắc cụ thể mà actor có thể đã trải qua. Mô
 * Hiện tại họ đang thực hiện việc đó như thế nào?  
 * Họ bắt đầu gặp vướng mắc ở điểm nào?
 
-Tình huống bắt đầu
-
-→ User muốn hoàn thành việc gì
-
-→ Hiện tại họ làm như thế nào
-
-→ Điểm bắt đầu gặp vướng mắc
+**Tình huống bắt đầu:** học viên làm xong bài, thường là sát deadline, đọc lại và có cảm giác "không biết thế này đã đúng ý thầy cô chưa".  
+ → **User muốn hoàn thành việc gì:** nộp một bài đạt yêu cầu ngay lần đầu, không mất điểm vì hiểu sai đề.  
+ → **Hiện tại họ làm như thế nào:** đọc lại đề, có thể liếc qua rubric (nếu biết là có rubric), hỏi bạn hoặc nhóm chat lớp, so với bài mẫu (nếu có), nhắn hỏi TA, nhờ ChatGPT xem thử, hoặc chấp nhận nộp luôn rồi chờ.  
+ → **Điểm bắt đầu gặp vướng mắc:** không tự hình dung được một bài "đạt" trông như thế nào theo từng tiêu chí, và không có ai phản hồi kịp trước hạn nộp.
 
 **Mô tả Situation & Job:**
 
 Khi **\[tình huống/trigger\]**, **\[actor\]** đang cố **\[việc cần hoàn thành\]** bằng cách **\[cách họ đang làm hiện tại\]**.
 
-………………………………………………………………………………
+> Khi làm xong bài tập và sắp đến hạn nộp mà không chắc mình hiểu đúng yêu cầu, học viên đang cố nộp được một bài đạt yêu cầu ngay lần đầu bằng cách đọc lại đề, hỏi bạn hoặc nhóm chat, hoặc tự đối chiếu với rubric nếu có để ý tới.
 
 **JTBD Hypothesis:**
 
 Khi **\[situation\]**, tôi muốn **\[progress\]**, để có thể **\[desired outcome\]**.
 
-………………………………………………………………………………
+> Khi tôi sắp nộp bài mà không chắc mình làm đúng yêu cầu, tôi muốn biết bài mình còn thiếu gì so với điều giảng viên kỳ vọng trong lúc vẫn còn kịp sửa, để có thể nộp bài đạt yêu cầu mà không bị mất điểm oan hay phải làm lại.
 
 ## **5\. Pain — Viết các cách giải thích cạnh tranh**
 
@@ -135,21 +133,26 @@ Pain là barrier cản actor hoàn thành job và consequence đi kèm; không p
 * Có cách giải thích nào khác cho cùng hành vi?  
 * Pain có còn tồn tại nếu solution directive biến mất khỏi đầu nhóm không?
 
-**Pain Hypothesis A:**
+**Pain Hypothesis A — barrier ở khâu tự kiểm tra *sau khi làm*:**
 
 Khi **\[situation\]**, **\[actor\]** gặp khó khăn trong việc **\[job\]** vì **\[barrier\]**, dẫn đến **\[consequence\]**.
 
-………………………………………………………………………………
+Khi làm xong bài tập và sắp đến hạn nộp mà không chắc mình làm đúng yêu cầu, học viên gặp khó khăn trong việc nộp được một bài đạt yêu cầu ngay lần đầu vì không tự hình dung được một bài "đạt" trông như thế nào theo từng tiêu chí, và không có ai phản hồi kịp trước hạn nộp (rubric trừu tượng hoặc không để ý tới, không có bài mẫu, TA/bạn trả lời chậm hoặc không chắc đúng), dẫn đến nộp bài trong trạng thái không chắc chắn và bị trừ điểm vì những lỗi lẽ ra sửa được nếu biết sớm.
 
-**Pain Hypothesis B — cách giải thích cạnh tranh:**
+**Pain Hypothesis B — cách giải thích cạnh tranh — barrier ở khâu hiểu đề *trước khi làm*:**
 
 Khi **\[situation\]**, **\[actor\]** gặp khó khăn trong việc **\[job\]** vì **\[barrier\]**, dẫn đến **\[consequence\]**.
 
-………………………………………………………………………………
+Khi bắt đầu đọc đề và lên hướng làm bài, học viên gặp khó khăn trong việc hiểu đúng đề bài thực sự yêu cầu gì vì đề bài và rubric mơ hồ, dùng thuật ngữ học viên chưa nắm, hoặc không nói rõ mức nào là "đạt", dẫn đến làm sai hướng ngay từ đầu; đến lúc nhận ra thì phải làm lại phần lớn và không kịp trước deadline.  
+Vì sao B cạnh tranh với A: nếu B đúng, việc chỉ ra lỗi lúc bấm nộp là quá muộn — pain nằm ở đầu quá trình, và nguyên nhân gốc có thể thuộc về cách ra đề/viết rubric (giảng viên), không phải thiếu công cụ kiểm tra của học viên.
 
-**Giả thuyết nhóm chọn để điều tra trước:** A / B
+**Giả thuyết nhóm chọn để điều tra trước:** A
 
-**Lý do chọn:** …………………………………………………………………….
+**Lý do chọn:**
+
+* Người phù hợp để phỏng vấn ("trong 7 ngày gần đây đã nộp một bài mà không chắc mình làm đúng yêu cầu") khớp trực tiếp với tình huống của A → dễ tìm người và dễ có câu chuyện cụ thể.  
+* A là giả định ngầm mạnh nhất của solution directive → kiểm tra A trước là kiểm tra trực tiếp nền móng của directive.  
+* Không bỏ B: Conversation Guide sẽ có câu phân biệt A/B — *"Bạn bắt đầu thấy không chắc từ lúc nào?"* Nếu sự không chắc xuất hiện ngay khi đọc đề → nghiêng về B; nếu xuất hiện sau khi làm xong → nghiêng về A.
 
 ## **6\. Evidence — Xác định điều cần tìm trước khi viết câu hỏi**
 
@@ -168,11 +171,11 @@ Evidence phải đến từ sự kiện, hành vi, workaround và hậu quả đ
 
 | Cần kiểm tra | Evidence làm nhóm tin hơn | Evidence làm nhóm nghi ngờ hoặc bác bỏ |
 | :---- | :---- | :---- |
-| Situation có thật |  |  |
-| Pain có ý nghĩa |  |  |
-| Workaround tồn tại |  |  |
-| Consequence tồn tại |  |  |
-| Pattern có lặp |  |  |
+| Situation có thật | Kể được một lần cụ thể trong 1–2 tuần gần đây: nhớ tên bài, deadline, phần nào mình không chắc. | Chỉ nói chung chung ("thường thì…", "chắc là…"), không nhớ được lần cụ thể nào; hoặc thường tự tin khi nộp. |
+| Pain có ý nghĩa | Bài có tính điểm/ảnh hưởng kết quả; sự lo lắng thể hiện bằng hành động (thức khuya rà lại, sửa nhiều lần, hỏi nhiều người). | Bài không quan trọng, "nộp cho xong"; không quan tâm điểm; không chắc nhưng không làm gì và không bận tâm. |
+| Workaround tồn tại | Đã chủ động làm gì đó: hỏi TA/bạn, so với bài mẫu, đọc lại rubric từng dòng, dán bài vào ChatGPT… kèm thời gian/công sức bỏ ra. | Không có workaround nào — chỉ nộp luôn; hoặc workaround hiện tại (hỏi bạn, ChatGPT) đã đủ tốt và nhanh. |
+| Consequence tồn tại | Bị trừ điểm / phải nộp lại vì hiểu sai hoặc thiếu yêu cầu; feedback của TA chỉ ra đúng chỗ họ từng nghi ngờ. | Điểm vẫn ổn dù không chắc; "không chắc" chỉ là cảm giác, không dẫn tới hậu quả quan sát được. |
+| Pattern có lặp | Xảy ra ở nhiều bài/nhiều môn; kể được ≥ 2 lần. | Chỉ xảy ra một lần với một đề đặc biệt mơ hồ (→ nghiêng về B hoặc lỗi của đề, không phải pattern của học viên). |
 
 ## **Chốt Problem Hypothesis và park solution**
 
